@@ -4,7 +4,7 @@
   <listeners>
     <listener class-name="com.linda.maven.utils.TestListenerUtils"/>
   </listeners>
-  <test name="TC0001_Test">
+  <test name="TC0001_Test1">
     <classes>
       <class name="com.linda.maven.testcases.TC0001_MercuryToursLoginDPTest"/>
     </classes>
