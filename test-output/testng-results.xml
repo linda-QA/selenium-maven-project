@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Browser = chrome]]>
+    </line>
+    <line>
+      <![CDATA[Headless = true]]>
+    </line>
+    <line>
+      <![CDATA[URL = https://demo.guru99.com/test/newtours/]]>
+    </line>
+    <line>
+      <![CDATA[Username: linda | Password: testxyz@123]]>
+    </line>
+    <line>
+      <![CDATA[Username: 123456 | Password: abcdwerwr123]]>
+    </line>
+    <line>
+      <![CDATA[Username: !@#$%^& | Password: 1234etewgdeg]]>
+    </line>
+    <line>
+      <![CDATA[Username: -------- | Password: @$@#%etewgdeg]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-03-25T19:28:05 IST" name="TC0001_Suite" finished-at="2026-03-25T19:29:01 IST" duration-ms="55648">
+    <groups>
+    </groups>
+    <test started-at="2026-03-25T19:28:05 IST" name="TC0001_Test" finished-at="2026-03-25T19:29:01 IST" duration-ms="55648">
+      <class name="com.linda.maven.testcases.TC0001_MercuryToursLoginDPTest">
+        <test-method is-config="true" signature="initBrowser(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.linda.maven.testcases.TC0001_MercuryToursLoginDPTest@2aceadd4]" started-at="2026-03-25T19:28:05 IST" name="initBrowser" finished-at="2026-03-25T19:28:26 IST" duration-ms="20977" status="PASS">
+          <params>
+            <param index="0">
+              <value is-null="true"/>
+            </param>
+            <param index="1">
+              <value is-null="true"/>
+            </param>
+            <param index="2">
+              <value is-null="true"/>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[Browser = chrome]]>
+            </line>
+            <line>
+              <![CDATA[Headless = true]]>
+            </line>
+            <line>
+              <![CDATA[URL = https://demo.guru99.com/test/newtours/]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- initBrowser -->
+        <test-method is-config="true" signature="verifyHomePageTitle()[pri:0, instance:com.linda.maven.testcases.TC0001_MercuryToursLoginDPTest@2aceadd4]" started-at="2026-03-25T19:28:26 IST" name="verifyHomePageTitle" finished-at="2026-03-25T19:28:34 IST" duration-ms="7606" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHomePageTitle -->
+        <test-method signature="invalidLoginTest(java.lang.String,java.lang.String)[pri:0, instance:com.linda.maven.testcases.TC0001_MercuryToursLoginDPTest@2aceadd4]" started-at="2026-03-25T19:28:34 IST" name="invalidLoginTest" data-provider="getLoginData" finished-at="2026-03-25T19:28:37 IST" duration-ms="3531" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[linda]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[testxyz@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[Username: linda | Password: testxyz@123]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- invalidLoginTest -->
+        <test-method is-config="true" signature="goBackToHomePage()[pri:0, instance:com.linda.maven.testcases.TC0001_MercuryToursLoginDPTest@2aceadd4]" started-at="2026-03-25T19:28:37 IST" name="goBackToHomePage" finished-at="2026-03-25T19:28:41 IST" duration-ms="3167" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- goBackToHomePage -->
+        <test-method is-config="true" signature="verifyHomePageTitle()[pri:0, instance:com.linda.maven.testcases.TC0001_MercuryToursLoginDPTest@2aceadd4]" started-at="2026-03-25T19:28:41 IST" name="verifyHomePageTitle" finished-at="2026-03-25T19:28:43 IST" duration-ms="2042" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHomePageTitle -->
+        <test-method signature="invalidLoginTest(java.lang.String,java.lang.String)[pri:0, instance:com.linda.maven.testcases.TC0001_MercuryToursLoginDPTest@2aceadd4]" started-at="2026-03-25T19:28:43 IST" name="invalidLoginTest" data-provider="getLoginData" finished-at="2026-03-25T19:28:48 IST" duration-ms="5074" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[123456]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[abcdwerwr123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[Username: 123456 | Password: abcdwerwr123]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- invalidLoginTest -->
+        <test-method is-config="true" signature="goBackToHomePage()[pri:0, instance:com.linda.maven.testcases.TC0001_MercuryToursLoginDPTest@2aceadd4]" started-at="2026-03-25T19:28:48 IST" name="goBackToHomePage" finished-at="2026-03-25T19:28:49 IST" duration-ms="1266" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- goBackToHomePage -->
+        <test-method is-config="true" signature="verifyHomePageTitle()[pri:0, instance:com.linda.maven.testcases.TC0001_MercuryToursLoginDPTest@2aceadd4]" started-at="2026-03-25T19:28:49 IST" name="verifyHomePageTitle" finished-at="2026-03-25T19:28:51 IST" duration-ms="2195" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHomePageTitle -->
+        <test-method signature="invalidLoginTest(java.lang.String,java.lang.String)[pri:0, instance:com.linda.maven.testcases.TC0001_MercuryToursLoginDPTest@2aceadd4]" started-at="2026-03-25T19:28:51 IST" name="invalidLoginTest" data-provider="getLoginData" finished-at="2026-03-25T19:28:54 IST" duration-ms="2945" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[!@#$%^&]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[1234etewgdeg]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[Username: !@#$%^& | Password: 1234etewgdeg]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- invalidLoginTest -->
+        <test-method is-config="true" signature="goBackToHomePage()[pri:0, instance:com.linda.maven.testcases.TC0001_MercuryToursLoginDPTest@2aceadd4]" started-at="2026-03-25T19:28:54 IST" name="goBackToHomePage" finished-at="2026-03-25T19:28:56 IST" duration-ms="2137" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- goBackToHomePage -->
+        <test-method is-config="true" signature="verifyHomePageTitle()[pri:0, instance:com.linda.maven.testcases.TC0001_MercuryToursLoginDPTest@2aceadd4]" started-at="2026-03-25T19:28:56 IST" name="verifyHomePageTitle" finished-at="2026-03-25T19:28:57 IST" duration-ms="920" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHomePageTitle -->
+        <test-method signature="invalidLoginTest(java.lang.String,java.lang.String)[pri:0, instance:com.linda.maven.testcases.TC0001_MercuryToursLoginDPTest@2aceadd4]" started-at="2026-03-25T19:28:57 IST" name="invalidLoginTest" data-provider="getLoginData" finished-at="2026-03-25T19:28:59 IST" duration-ms="1494" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[--------]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[@$@#%etewgdeg]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[Username: -------- | Password: @$@#%etewgdeg]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- invalidLoginTest -->
+        <test-method is-config="true" signature="goBackToHomePage()[pri:0, instance:com.linda.maven.testcases.TC0001_MercuryToursLoginDPTest@2aceadd4]" started-at="2026-03-25T19:28:59 IST" name="goBackToHomePage" finished-at="2026-03-25T19:29:01 IST" duration-ms="2116" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- goBackToHomePage -->
+        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:com.linda.maven.testcases.TC0001_MercuryToursLoginDPTest@2aceadd4]" started-at="2026-03-25T19:29:01 IST" name="quitBrowser" finished-at="2026-03-25T19:29:01 IST" duration-ms="121" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitBrowser -->
+      </class> <!-- com.linda.maven.testcases.TC0001_MercuryToursLoginDPTest -->
+    </test> <!-- TC0001_Test -->
+  </suite> <!-- TC0001_Suite -->
+</testng-results>
